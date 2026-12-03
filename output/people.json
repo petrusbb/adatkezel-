@@ -1,0 +1,62 @@
+[
+  {
+    "id": "P87685",
+    "name": "Simonné Horváth Edit",
+    "age": 60,
+    "male": false
+  },
+  {
+    "id": "P26505",
+    "name": "Dr. Hegedüs L. Imre",
+    "age": 61,
+    "male": true
+  },
+  {
+    "id": "P72173",
+    "name": "Dr. Oláh M. Zsolt",
+    "age": 76,
+    "male": true
+  },
+  {
+    "id": "P05503",
+    "name": "Tóth Szekeres Tamás",
+    "age": 34,
+    "male": true
+  },
+  {
+    "id": "P40831",
+    "name": "Dr. S. Szabó Miklós",
+    "age": 39,
+    "male": true
+  },
+  {
+    "id": "P88318",
+    "name": "Dr. Horváthné Varga Zsófia Gréta",
+    "age": 56,
+    "male": false
+  },
+  {
+    "id": "P48204",
+    "name": "Nagy László Mária",
+    "age": 37,
+    "male": false
+  },
+  {
+    "id": "P97339",
+    "name": "Kovács Magdolna Petra",
+    "age": 66,
+    "male": false
+  },
+  {
+    "id": "P86957",
+    "name": "Szabóné Dr. Molnár Edina Noémi",
+    "age": 31,
+    "male": false
+  },
+  {
+    "id": "P30710",
+    "name": "Dr. Farkas I. Imre",
+    "age": 26,
+    "male": true
+  }
+]

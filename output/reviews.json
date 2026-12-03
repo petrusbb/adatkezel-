@@ -1,0 +1,72 @@
+[
+  {
+    "review_id": "R13586",
+    "person_id": "P30710",
+    "movie_id": "M56660",
+    "rating": 5,
+    "recommended": false
+  },
+  {
+    "review_id": "R85131",
+    "person_id": "P40831",
+    "movie_id": "M82956",
+    "rating": 5,
+    "recommended": false
+  },
+  {
+    "review_id": "R87838",
+    "person_id": "P26505",
+    "movie_id": "M47069",
+    "rating": 5,
+    "recommended": false
+  },
+  {
+    "review_id": "R51627",
+    "person_id": "P88318",
+    "movie_id": "M56660",
+    "rating": 8,
+    "recommended": true
+  },
+  {
+    "review_id": "R16443",
+    "person_id": "P05503",
+    "movie_id": "M85156",
+    "rating": 6,
+    "recommended": false
+  },
+  {
+    "review_id": "R04627",
+    "person_id": "P87685",
+    "movie_id": "M12260",
+    "rating": 9,
+    "recommended": true
+  },
+  {
+    "review_id": "R29329",
+    "person_id": "P05503",
+    "movie_id": "M82956",
+    "rating": 1,
+    "recommended": false
+  },
+  {
+    "review_id": "R61873",
+    "person_id": "P26505",
+    "movie_id": "M58866",
+    "rating": 3,
+    "recommended": false
+  },
+  {
+    "review_id": "R15391",
+    "person_id": "P26505",
+    "movie_id": "M56660",
+    "rating": 4,
+    "recommended": false
+  },
+  {
+    "review_id": "R19585",
+    "person_id": "P87685",
+    "movie_id": "M12694",
+    "rating": 4,
+    "recommended": false
+  }
+]
