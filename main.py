@@ -1,11 +1,11 @@
 import os
 import openpyxl
 from openpyxl.workbook import Workbook
-# import cx_Oracle
+import cx_Oracle
 
 from data.basic.generator import generate_dataset
 from data.basic.model_dataclasses import Person, Movie, Review
-from data.basic.handler import csv_dict, my_json, xlsx  # , sql
+from data.basic.handler import csv_dict, my_json, xlsx  , sql
 
 OUTPUT_DIR = "output"
 
