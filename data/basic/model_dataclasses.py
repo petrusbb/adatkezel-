@@ -26,22 +26,3 @@ class Review:
     rating: int = field(repr=True, compare=False)
     recommended: bool = field(default=True, repr=True, compare=False)
 
-    # # 5. Oracle SQL írás és visszaolvasás
-    # #cx_Oracle.init_oracle_client(lib_dir=INSTANT_CLIENT_DIR)
-    # connection = cx_Oracle.connect(
-    #     user=ORACLE_USER,
-    #     password=ORACLE_PASSWORD,
-    #     dsn=ORACLE_DSN,
-    # )
-    # try:
-    #     sql.write(people, connection, create=True)
-    #     sql.write(movies, connection, create=True)
-    #     sql.write(reviews, connection, create=True)
-    #
-    #     p_sql = sql.read(Person, connection)
-    #     m_sql = sql.read(Movie, connection)
-    #     r_sql = sql.read(Review, connection)
-    #     print(f"Oracle SQL visszaolvasva: {len(p_sql)}, {len(m_sql)}, {len(r_sql)}")
-    #     print("Példa értékelés SQL-ből:", r_sql[0])
-    # finally:
-    #     connection.close()
